@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<title>Jamshid Sartaroshxonasi</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Onest:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="pole"></div>
+<div class="w">
+<header class="hero">
+<small>Xush kelibsiz! / Добро пожаловать!</small>
+<h1>JAMSHID<span>SARTAROSHXONASI</span></h1>
+<div id="shop" class="pill" style="display:none"></div><div class="stat"><b id="num">–</b><p><strong id="st">Navbat yuklanmoqda</strong><span id="st2">Очередь загружается</span></p></div>
+</header>
+
+<div id="admin" style="display:none"><h2>Admin panel</h2><div class="form"><div style="display:flex;gap:8px;margin-bottom:14px"><button class="b s" id="tg" style="flex:1">Yopish / Закрыть</button><button class="b s" id="ac" style="flex:1;color:var(--rd)">Tozalash / Очистить</button></div><label for="an">Kelgan mijoz qo‘shish / Добавить клиента</label><input id="an" maxlength="30"><button class="b" id="aadd">Qo‘shish / Добавить</button></div><div id="ownerPay" style="display:none;margin-top:14px"><div class="form"><label for="cin">Karta raqami (16 xona)</label><input id="cin" inputmode="numeric" maxlength="19"><label for="chn">Karta egasi</label><input id="chn" maxlength="40"><button class="b" id="csv">Saqlash / Сохранить</button></div></div><p class="note">«✓ Tayyor» mijozni navbatdan olib tashlaydi.</p><button class="x" id="lo">Chiqish / Выйти</button></div>
+<h2>Jonli navbat / Очередь</h2>
+<div id="list"><div class="msg">Yuklanmoqda… / Загрузка…</div></div>
+
+<div id="join" style="display:none">
+<h2>Navbat olish / Взять очередь</h2>
+<div class="form">
+<label for="nm">Ismingiz / Ваше имя</label>
+<input id="nm" maxlength="30" autocomplete="given-name">
+<label for="sv">Xizmat / Услуга</label>
+<select id="sv">
+<option>Zamonaviy soch olish / Современная стрижка</option>
+<option>Soch kesish / Простая стрижка</option>
+<option>Yuvish + soch kesish / Помыть и стричь</option>
+<option>Soqol / Борода</option>
+<option>Okantovka / Окантовка</option>
+<option>Bolalar sochi / Детская стрижка</option>
+<option>Chistka / Чистка лица</option>
+<option>Boshqa / Другое</option>
+</select>
+<button class="b" id="go">Navbatga yozilish / Записаться</button>
+</div></div>
+
+<h2>Narxlar / Цены</h2>
+<div class="pl">
+<div class="p"><div class="a">Zamonaviy soch olish<small>Современная стрижка по фото и видео · kattalar / bolalar</small></div><i></i><span class="v">100.000 /<br>80.000</span></div>
+<div class="p"><div class="a">Soch kesish (oddiy)<small>Стрижка простая</small></div><i></i><span class="v">50.000</span></div>
+<div class="p"><div class="a">1 marta yuvish + kesish<small>1 раз помыть и стричь</small></div><i></i><span class="v">60.000</span></div>
+<div class="p"><div class="a">2 marta yuvish + kesish<small>2 раза помыть и стричь</small></div><i></i><span class="v">70.000</span></div>
+<div class="p"><div class="a">Soqol olish / shakl berish<small>Побрить бороду / Оформление</small></div><i></i><span class="v">30.000</span></div>
+<div class="p"><div class="a">Okantovka<small>Chetlarini tekislash · Окантовка</small></div><i></i><span class="v">30.000</span></div>
+<div class="p"><div class="a">Bolalar sochini kesish<small>Стрижка детей</small></div><i></i><span class="v">40.000</span></div>
+<div class="p"><div class="a">Yuzni tozalash (Chistka)<small>Чистка лица</small></div><i></i><span class="v">50.000</span></div>
+<div class="p"><div class="a">Keratin, piling, zalonka<small>Кератин, пилинг, заломы, прочее</small></div><i></i><span class="v w2">Kelishilgan narxda</span></div>
+</div>
+<p class="note">Narxlar so‘mda / Цены в сумах</p>
+
+<div id="pay" style="display:none"><h2>To‘lov / Оплата</h2><div class="form"><label>Karta raqami / Номер карты</label><div id="cardn" style="font:600 22px Unbounded,sans-serif;letter-spacing:1px;margin-bottom:4px;word-break:break-all"></div><div id="cardh" class="note" style="margin:0 0 14px"></div><button class="b" id="cp">Nusxa olish / Копировать</button><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px"><a class="b s" href="https://payme.uz" target="_blank" rel="noopener">Payme</a><a class="b s" href="https://click.uz" target="_blank" rel="noopener">Click</a></div><label for="shot" style="margin-top:14px">To‘lov skrini / Скрин чека</label><input id="shot" type="file" accept="image/*" style="height:auto;padding:12px"><button class="b" id="chk">Tekshirish / Проверить</button><div id="chr" class="note" style="margin:10px 0 0"></div><p class="note" style="font-weight:700;color:var(--tx)">Izohga kodni yozing / Код в комментарий: <span id="paycode"></span></p><p class="note">To‘lov tasdiqlangach karta yashiriladi. Kartani nusxalab, Payme yoki Click ilovasida o‘tkazing. / Скопируйте карту и переведите через Payme или Click.</p></div></div>
+<h2>Manzil / Адрес</h2>
+<a class="b s" href="https://www.google.com/maps/search/?api=1&query=Jamshid+sartaroshxonasi" target="_blank" rel="noopener">📍 Google Maps’da ochish / Открыть карту</a>
+
+<footer>Navbat olishni unutmang! / Не забудьте взять очередь!<br><button class="x" id="lgb" style="margin:14px 0 0">🔐 Admin</button></footer>
+<div id="lg" class="form" style="display:none;margin-top:10px"><label for="lu">Login</label><input id="lu" autocomplete="username" autocapitalize="none"><label for="lp">Parol / Пароль</label><input id="lp" type="password" autocomplete="current-password"><div id="le" class="note" style="color:var(--rd);margin:0 0 10px"></div><button class="b" id="li">Kirish / Войти</button></div>
+</div>
+
+<div class="bar"><div>
+<a class="b c" href="tel:+998944188998">📞 Qo‘ng‘iroq</a>
+<a class="b s" href="https://www.google.com/maps/search/?api=1&query=Jamshid+sartaroshxonasi" target="_blank" rel="noopener">📍 Xarita</a>
+<a class="b" href="#join" id="cta">Navbat</a>
+</div></div>
+
+<script src="script.js"></script>
+</body>
+</html>
